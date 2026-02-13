@@ -1,0 +1,16 @@
+feature_clean,importance
+Contract Month-to-month,0.07339653641839837
+tenure,0.05399645695227604
+is month to month,0.051331232989641734
+Contract Two year,0.04300271460248221
+PaymentMethod Electronic check,0.04236896371267701
+InternetService Fiber optic,0.03887850993874329
+is electronic check,0.03349253368753687
+TechSupport No,0.033148709840942925
+tenure bucket 25-72m,0.03270697986350327
+OnlineSecurity No,0.031630508926437165
+StreamingMovies No internet service,0.030267214707542532
+tenure bucket 0-6m,0.03012761524996415
+StreamingTV No internet service,0.027706193195411087
+MonthlyCharges,0.02739297603182563
+OnlineSecurity Yes,0.02458212336729928

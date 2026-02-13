@@ -1,0 +1,22 @@
+cat > .gitignore << 'EOF'
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+.virtual_documents/
+
+# Model files
+*.pkl
+
+# Logs
+*.log
+EOF
